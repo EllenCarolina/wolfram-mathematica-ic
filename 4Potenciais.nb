@@ -1,0 +1,328 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     12174,        318]
+NotebookOptionsPosition[     11684,        301]
+NotebookOutlinePosition[     12090,        317]
+CellTagsIndexPosition[     12047,        314]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"gra", "=", 
+    RowBox[{"Graphics", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"Thickness", "[", "0.005", "]"}], ",", 
+        RowBox[{"{", 
+         RowBox[{
+          RowBox[{"Line", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"0.5", ",", "0"}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"0.5", ",", "0.5"}], "}"}]}], "}"}], "]"}], ",", 
+          RowBox[{"Line", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"1.0", ",", "0"}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"1.0", ",", "0.5"}], "}"}]}], "}"}], "]"}], ",", 
+          RowBox[{"Line", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"1.5", ",", "0"}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"1.5", ",", "0.5"}], "}"}]}], "}"}], "]"}], ",", 
+          RowBox[{"Line", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"0.5", ",", 
+               RowBox[{"-", "0.25"}]}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"0.5", ",", 
+               RowBox[{"-", "0.3"}]}], "}"}]}], "}"}], "]"}], ",", 
+          RowBox[{"Line", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"0.5", ",", 
+               RowBox[{"-", "0.3"}]}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"0.925", ",", 
+               RowBox[{"-", "0.3"}]}], "}"}]}], "}"}], "]"}], ",", 
+          RowBox[{"Line", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"0.925", ",", 
+               RowBox[{"-", "0.25"}]}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"0.925", ",", 
+               RowBox[{"-", "0.3"}]}], "}"}]}], "}"}], "]"}], ",", 
+          RowBox[{"Line", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"1.025", ",", 
+               RowBox[{"-", "0.25"}]}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"1.025", ",", 
+               RowBox[{"-", "0.3"}]}], "}"}]}], "}"}], "]"}], ",", 
+          RowBox[{"Line", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"1.025", ",", 
+               RowBox[{"-", "0.3"}]}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"1.45", ",", 
+               RowBox[{"-", "0.3"}]}], "}"}]}], "}"}], "]"}], ",", 
+          RowBox[{"Line", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"1.45", ",", 
+               RowBox[{"-", "0.25"}]}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"1.45", ",", 
+               RowBox[{"-", "0.3"}]}], "}"}]}], "}"}], "]"}], ",", 
+          RowBox[{"Arrow", "[", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"0.2", ",", "0.55"}], "}"}], ",", 
+             RowBox[{"{", 
+              RowBox[{"1.85", ",", "0.55"}], "}"}]}], "}"}], "]"}]}], " ", 
+         "}"}], ",", 
+        RowBox[{"Text", "[", 
+         RowBox[{
+          RowBox[{"Style", "[", 
+           RowBox[{"\"\<\\!\\(\\*SubscriptBox[\\(z\\), \\(1\\)]\\)\>\"", ",", 
+            RowBox[{"FontSize", "->", "18"}]}], "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.5", ",", 
+            RowBox[{"-", "0.1"}]}], "}"}]}], "]"}], ",", 
+        RowBox[{"Text", "[", 
+         RowBox[{
+          RowBox[{"Style", "[", 
+           RowBox[{"\"\<\\!\\(\\*SubscriptBox[\\(z\\), \\(2\\)]\\)\>\"", ",", 
+            RowBox[{"FontSize", "->", "18"}]}], "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"1.0", ",", 
+            RowBox[{"-", "0.1"}]}], "}"}]}], "]"}], ",", 
+        RowBox[{"Text", "[", 
+         RowBox[{
+          RowBox[{"Style", "[", 
+           RowBox[{"\"\<\\!\\(\\*SubscriptBox[\\(z\\), \\(3\\)]\\)\>\"", ",", 
+            RowBox[{"FontSize", "->", "18"}]}], "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"1.5", ",", 
+            RowBox[{"-", "0.1"}]}], "}"}]}], "]"}], ",", 
+        RowBox[{"(*", 
+         RowBox[{
+          RowBox[{"Potenciais", " ", "V1"}], ",", "V2", ",", "V3", ",", 
+          RowBox[{"V4", " ", "centralizados"}]}], "*)"}], 
+        RowBox[{"Text", "[", 
+         RowBox[{
+          RowBox[{"Style", "[", 
+           RowBox[{
+           "\"\<\\!\\(\\*SubscriptBox[\\(V\\), \\(1\\)]\\)\>\"", ",", "Bold", 
+            ",", "Blue", ",", 
+            RowBox[{"FontSize", "->", "20"}]}], "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.25", ",", "0.25"}], "}"}]}], "]"}], ",", 
+        RowBox[{"Text", "[", 
+         RowBox[{
+          RowBox[{"Style", "[", 
+           RowBox[{
+           "\"\<\\!\\(\\*SubscriptBox[\\(V\\), \\(2\\)]\\)\>\"", ",", "Bold", 
+            ",", "Blue", ",", 
+            RowBox[{"FontSize", "->", "20"}]}], "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.75", ",", "0.25"}], "}"}]}], "]"}], ",", 
+        RowBox[{"Text", "[", 
+         RowBox[{
+          RowBox[{"Style", "[", 
+           RowBox[{
+           "\"\<\\!\\(\\*SubscriptBox[\\(V\\), \\(3\\)]\\)\>\"", ",", "Bold", 
+            ",", "Blue", ",", 
+            RowBox[{"FontSize", "->", "20"}]}], "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"1.25", ",", "0.25"}], "}"}]}], "]"}], ",", 
+        RowBox[{"Text", "[", 
+         RowBox[{
+          RowBox[{"Style", "[", 
+           RowBox[{
+           "\"\<\\!\\(\\*SubscriptBox[\\(V\\), \\(4\\)]\\)\>\"", ",", "Bold", 
+            ",", "Blue", ",", 
+            RowBox[{"FontSize", "->", "20"}]}], "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"1.75", ",", "0.25"}], "}"}]}], "]"}], ",", 
+        RowBox[{"(*", 
+         RowBox[{"V4", " ", "adicionado"}], "*)"}], 
+        RowBox[{"(*", 
+         RowBox[{"Dist\[AHat]ncias", " ", "d2", " ", "e", " ", "d3"}], "*)"}], 
+        RowBox[{"Text", "[", 
+         RowBox[{
+          RowBox[{"Style", "[", 
+           RowBox[{"\"\<\!\(\*SubscriptBox[\(d\), \(2\)]\)\>\"", ",", " ", 
+            RowBox[{"FontSize", "->", "14"}]}], "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0.75", ",", 
+            RowBox[{"-", "0.4"}]}], "}"}]}], "]"}], ",", 
+        RowBox[{"Text", "[", 
+         RowBox[{
+          RowBox[{"Style", "[", 
+           RowBox[{"\"\<\!\(\*SubscriptBox[\(d\), \(3\)]\)\>\"", ",", " ", 
+            RowBox[{"FontSize", "->", "14"}]}], "]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"1.25", ",", 
+            RowBox[{"-", "0.4"}]}], "}"}]}], "]"}]}], "\[IndentingNewLine]", 
+       "}"}], ",", "\[IndentingNewLine]", "\[IndentingNewLine]", 
+      RowBox[{"PlotRange", "->", 
+       RowBox[{"{", 
+        RowBox[{
+         RowBox[{"{", 
+          RowBox[{"0.08", ",", "2.1"}], "}"}], ",", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"-", "0.5"}], ",", "0.6"}], "}"}]}], "}"}]}], ",", 
+      RowBox[{"AspectRatio", "->", "Automatic"}], ",", 
+      RowBox[{"Axes", "->", "False"}], ",", 
+      RowBox[{"Frame", "->", "False"}]}], "]"}]}], ";"}], 
+  "\[IndentingNewLine]", "\n", "\[IndentingNewLine]"}], "\n", 
+ RowBox[{"Show", "[", "gra", "]"}]}], "Input",
+ CellChangeTimes->{{3.955389307779396*^9, 3.955389320617178*^9}, {
+   3.9553893565596275`*^9, 3.955389434103401*^9}, 3.95538969138406*^9, {
+   3.9553898377992496`*^9, 3.955389878580511*^9}, {3.955390006100111*^9, 
+   3.95539002212875*^9}, {3.9553902208373413`*^9, 3.955390279704462*^9}, {
+   3.955390324896942*^9, 3.9553903939240093`*^9}, {3.955390441697399*^9, 
+   3.95539049595409*^9}, {3.955392257867895*^9, 3.9553922605884647`*^9}, {
+   3.9553923030424366`*^9, 3.9553923280852203`*^9}, {3.9553923696223335`*^9, 
+   3.955392432617838*^9}, {3.955392484411907*^9, 3.9553926996515427`*^9}, {
+   3.95539282389995*^9, 3.9553928421058064`*^9}},
+ CellLabel->
+  "In[171]:=",ExpressionUUID->"21131bab-252c-614c-9c93-4f787eb40ad0"],
+
+Cell[BoxData[
+ GraphicsBox[
+  {Thickness[
+   0.005], {LineBox[{{0.5, 0}, {0.5, 0.5}}], LineBox[{{1., 0}, {1., 0.5}}], 
+    LineBox[{{1.5, 0}, {1.5, 0.5}}], LineBox[{{0.5, -0.25}, {0.5, -0.3}}], 
+    LineBox[{{0.5, -0.3}, {0.925, -0.3}}], 
+    LineBox[{{0.925, -0.25}, {0.925, -0.3}}], 
+    LineBox[{{1.025, -0.25}, {1.025, -0.3}}], 
+    LineBox[{{1.025, -0.3}, {1.45, -0.3}}], 
+    LineBox[{{1.45, -0.25}, {1.45, -0.3}}], 
+    ArrowBox[{{0.2, 0.55}, {1.85, 0.55}}]}, InsetBox[
+    StyleBox["\<\"\\!\\(\\*SubscriptBox[\\(z\\), \\(1\\)]\\)\"\>",
+     StripOnInput->False,
+     FontSize->18], {0.5, -0.1}], InsetBox[
+    StyleBox["\<\"\\!\\(\\*SubscriptBox[\\(z\\), \\(2\\)]\\)\"\>",
+     StripOnInput->False,
+     FontSize->18], {1., -0.1}], InsetBox[
+    StyleBox["\<\"\\!\\(\\*SubscriptBox[\\(z\\), \\(3\\)]\\)\"\>",
+     StripOnInput->False,
+     FontSize->18], {1.5, -0.1}], InsetBox[
+    StyleBox["\<\"\\!\\(\\*SubscriptBox[\\(V\\), \\(1\\)]\\)\"\>",
+     StripOnInput->False,
+     LineColor->RGBColor[0, 0, 1],
+     FrontFaceColor->RGBColor[0, 0, 1],
+     BackFaceColor->RGBColor[0, 0, 1],
+     GraphicsColor->RGBColor[0, 0, 1],
+     FontSize->20,
+     FontWeight->Bold,
+     FontColor->RGBColor[0, 0, 1]], {0.25, 0.25}], InsetBox[
+    StyleBox["\<\"\\!\\(\\*SubscriptBox[\\(V\\), \\(2\\)]\\)\"\>",
+     StripOnInput->False,
+     LineColor->RGBColor[0, 0, 1],
+     FrontFaceColor->RGBColor[0, 0, 1],
+     BackFaceColor->RGBColor[0, 0, 1],
+     GraphicsColor->RGBColor[0, 0, 1],
+     FontSize->20,
+     FontWeight->Bold,
+     FontColor->RGBColor[0, 0, 1]], {0.75, 0.25}], InsetBox[
+    StyleBox["\<\"\\!\\(\\*SubscriptBox[\\(V\\), \\(3\\)]\\)\"\>",
+     StripOnInput->False,
+     LineColor->RGBColor[0, 0, 1],
+     FrontFaceColor->RGBColor[0, 0, 1],
+     BackFaceColor->RGBColor[0, 0, 1],
+     GraphicsColor->RGBColor[0, 0, 1],
+     FontSize->20,
+     FontWeight->Bold,
+     FontColor->RGBColor[0, 0, 1]], {1.25, 0.25}], InsetBox[
+    StyleBox["\<\"\\!\\(\\*SubscriptBox[\\(V\\), \\(4\\)]\\)\"\>",
+     StripOnInput->False,
+     LineColor->RGBColor[0, 0, 1],
+     FrontFaceColor->RGBColor[0, 0, 1],
+     BackFaceColor->RGBColor[0, 0, 1],
+     GraphicsColor->RGBColor[0, 0, 1],
+     FontSize->20,
+     FontWeight->Bold,
+     FontColor->RGBColor[0, 0, 1]], {1.75, 0.25}], InsetBox[
+    StyleBox["\<\"\\!\\(\\*SubscriptBox[\\(d\\), \\(2\\)]\\)\"\>",
+     StripOnInput->False,
+     FontSize->14], {0.75, -0.4}], InsetBox[
+    StyleBox["\<\"\\!\\(\\*SubscriptBox[\\(d\\), \\(3\\)]\\)\"\>",
+     StripOnInput->False,
+     FontSize->14], {1.25, -0.4}]},
+  AspectRatio->Automatic,
+  Axes->False,
+  Frame->False,
+  PlotRange->{{0.08, 2.1}, {-0.5, 0.6}}]], "Output",
+ CellChangeTimes->{
+  3.9553905019934425`*^9, 3.955392273643324*^9, 3.955392329860199*^9, {
+   3.955392403726734*^9, 3.955392433697319*^9}, {3.95539248730056*^9, 
+   3.955392574694826*^9}, {3.955392614179247*^9, 3.955392700523615*^9}, {
+   3.9553928259565105`*^9, 3.9553928428538647`*^9}},
+ CellLabel->
+  "Out[172]=",ExpressionUUID->"ca9a209c-6a6e-6a41-943f-386f41801065"]
+}, Open  ]]
+},
+WindowSize->{1012.5, 495.75},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+FrontEndVersion->"14.0 for Microsoft Windows (64-bit) (December 12, 2023)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"0dd3ff59-dadd-524a-b9a5-7c94a621cca6"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 8053, 202, 581, "Input",ExpressionUUID->"21131bab-252c-614c-9c93-4f787eb40ad0"],
+Cell[8636, 226, 3032, 72, 236, "Output",ExpressionUUID->"ca9a209c-6a6e-6a41-943f-386f41801065"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

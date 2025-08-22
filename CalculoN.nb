@@ -1,0 +1,117 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[      3288,        107]
+NotebookOptionsPosition[      2797,         90]
+NotebookOutlinePosition[      3209,        106]
+CellTagsIndexPosition[      3166,        103]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"p0", "=", "1"}], ";"}], " "}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"m", "=", "1"}], ";"}], "  "}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"w", "=", "1"}], ";"}], "  "}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"z", "=", "1"}], ";"}], "  ", "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    RowBox[{"integrando", "[", 
+     RowBox[{"px_", ",", "py_"}], "]"}], ":=", 
+    RowBox[{"Exp", "[", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", 
+          RowBox[{"(", 
+           RowBox[{
+            RowBox[{"px", "^", "2"}], "+", 
+            RowBox[{"py", "^", "2"}]}], ")"}]}], "*", 
+         RowBox[{"w", "^", "2"}]}], ")"}], "/", "4"}], "+", 
+      RowBox[{"I", "*", 
+       RowBox[{"(", 
+        RowBox[{"px", "+", "py", "+", 
+         RowBox[{"Sqrt", "[", 
+          RowBox[{
+           RowBox[{"p0", "^", "2"}], "+", 
+           RowBox[{"px", "^", "2"}], "+", 
+           RowBox[{
+            RowBox[{"(", 
+             RowBox[{"py", "^", "2"}], ")"}], "*", "z"}], "-", 
+           RowBox[{
+            RowBox[{"p0", "/", "2"}], " ", "m"}]}], "]"}]}], ")"}]}]}], 
+     "]"}]}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{"Nvalor", "=", 
+  RowBox[{"1", "/", 
+   RowBox[{"NIntegrate", "[", 
+    RowBox[{
+     RowBox[{"integrando", "[", 
+      RowBox[{"px", ",", "py"}], "]"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"px", ",", 
+       RowBox[{"-", "\[Infinity]"}], ",", "\[Infinity]"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"py", ",", 
+       RowBox[{"-", "\[Infinity]"}], ",", "\[Infinity]"}], "}"}]}], 
+    "]"}]}]}]}], "Input",
+ CellChangeTimes->{{3.9519834659320335`*^9, 3.951983855328068*^9}, 
+   3.9519839078245735`*^9, {3.951983999437475*^9, 
+   3.9519840267133064`*^9}},ExpressionUUID->"a6c3d241-906f-8b4c-8ea5-\
+c568d2374242"],
+
+Cell[BoxData[
+ RowBox[{"0.23814093611953682`", "\[VeryThinSpace]", "-", 
+  RowBox[{"0.18643325463021324`", " ", "\[ImaginaryI]"}]}]], "Output",
+ CellChangeTimes->{3.9519838166326103`*^9, 3.951983856445486*^9, 
+  3.951983910334984*^9, 3.9519840112017345`*^9},
+ CellLabel->"Out[22]=",ExpressionUUID->"fbfc7c2a-6843-6145-a440-06afaa0531e9"]
+}, Open  ]]
+},
+WindowSize->{569.25, 450.75},
+WindowMargins->{{221.25, Automatic}, {12, Automatic}},
+FrontEndVersion->"14.0 for Microsoft Windows (64-bit) (December 12, 2023)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"bf72436b-bd19-8f49-84b6-3157b95e1f63"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 1861, 58, 266, "Input",ExpressionUUID->"a6c3d241-906f-8b4c-8ea5-c568d2374242"],
+Cell[2444, 82, 337, 5, 32, "Output",ExpressionUUID->"fbfc7c2a-6843-6145-a440-06afaa0531e9"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

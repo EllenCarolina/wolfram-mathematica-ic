@@ -1,0 +1,5 @@
+# excluding images and pdfs
+*.jpg
+*.jpeg
+*.png
+*.pdf

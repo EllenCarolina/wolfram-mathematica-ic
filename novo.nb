@@ -1,0 +1,361 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.1' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     12808,        353]
+NotebookOptionsPosition[     11401,        324]
+NotebookOutlinePosition[     11832,        341]
+CellTagsIndexPosition[     11789,        338]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+   "Definir", " ", "a", " ", "fun\[CCedilla]\[ATilde]o", " ", "a", " ", "ser",
+     " ", "resolvida"}], "*)"}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"solveA", "[", "value_", "]"}], ":=", 
+    RowBox[{"a", "/.", " ", 
+     RowBox[{"FindRoot", "[", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"NIntegrate", "[", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"Sqrt", "[", 
+            RowBox[{"2", "/", "Pi"}], "]"}], " ", 
+           RowBox[{"Exp", "[", 
+            RowBox[{
+             RowBox[{"-", "2"}], " ", 
+             RowBox[{"u", "^", "2"}]}], "]"}]}], ",", 
+          RowBox[{"{", 
+           RowBox[{"u", ",", 
+            RowBox[{"-", "a"}], ",", "a"}], "}"}]}], "]"}], "==", "value"}], 
+       ",", 
+       RowBox[{"{", 
+        RowBox[{"a", ",", "1"}], "}"}]}], "]"}]}]}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]", 
+   RowBox[{"(*", 
+    RowBox[{
+    "Criar", " ", "uma", " ", "tabela", " ", "com", " ", "os", " ", "valores",
+      " ", "de", " ", "0.1", " ", "a", " ", "0.9", " ", "e", " ", "suas", " ",
+      "solu\[CCedilla]\[OTilde]es", " ", "para", " ", "\"\<a\>\""}], "*)"}], 
+   "\n", 
+   RowBox[{
+    RowBox[{"resultTable", "=", 
+     RowBox[{"Table", "[", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"val", ",", 
+         RowBox[{"solveA", "[", "val", "]"}]}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"val", ",", "0.1", ",", "0.9", ",", "0.1"}], "}"}]}], "]"}]}],
+     ";"}], "\[IndentingNewLine]", "\[IndentingNewLine]", 
+   RowBox[{"(*", 
+    RowBox[{
+    "Exibir", " ", "os", " ", "resultados", " ", "em", " ", "forma", " ", 
+     "de", " ", "tabela"}], "*)"}], "\n", 
+   RowBox[{"Grid", "[", 
+    RowBox[{
+     RowBox[{"Prepend", "[", 
+      RowBox[{"resultTable", ",", 
+       RowBox[{"{", 
+        RowBox[{
+        "\"\<Valor\>\"", ",", "\"\<Solu\[CCedilla]\[ATilde]o de a\>\""}], 
+        "}"}]}], "]"}], ",", 
+     RowBox[{"Frame", "->", "All"}]}], "]"}], "\n"}]}]], "Input",
+ CellChangeTimes->{{3.95315937169771*^9, 3.9531595214891853`*^9}, {
+  3.9531596066503143`*^9, 3.9531596131925945`*^9}, {3.9531596433078346`*^9, 
+  3.953159647036148*^9}, {3.9531598993436756`*^9, 3.953159929644907*^9}, {
+  3.95316021123975*^9, 3.953160214599491*^9}},
+ CellLabel->
+  "In[287]:=",ExpressionUUID->"c5e5aa4f-a6f7-0448-9f57-a388a599f5c2"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NIntegrate", "nlim", 
+   "\"\\!\\(\\*RowBox[{\\\"u\\\"}]\\) = \\!\\(\\*RowBox[{\\\"a\\\"}]\\) is \
+not a valid limit of integration.\"", 2, 288, 93, 26240390096029403466, 
+   "Local"},
+  "MessageTemplate"]], "Message", "MSG",
+ CellChangeTimes->{3.953162481085848*^9},
+ CellLabel->
+  "During evaluation of \
+In[287]:=",ExpressionUUID->"e392a14b-c84d-9641-acba-2419412b848a"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NIntegrate", "nlim", 
+   "\"\\!\\(\\*RowBox[{\\\"u\\\"}]\\) = \\!\\(\\*RowBox[{\\\"a\\\"}]\\) is \
+not a valid limit of integration.\"", 2, 288, 94, 26240390096029403466, 
+   "Local"},
+  "MessageTemplate"]], "Message", "MSG",
+ CellChangeTimes->{3.9531624811329346`*^9},
+ CellLabel->
+  "During evaluation of \
+In[287]:=",ExpressionUUID->"cbe283d1-16a5-f14b-9acd-6ffbab10a2f2"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "NIntegrate", "nlim", 
+   "\"\\!\\(\\*RowBox[{\\\"u\\\"}]\\) = \\!\\(\\*RowBox[{\\\"a\\\"}]\\) is \
+not a valid limit of integration.\"", 2, 288, 95, 26240390096029403466, 
+   "Local"},
+  "MessageTemplate"]], "Message", "MSG",
+ CellChangeTimes->{3.953162481463337*^9},
+ CellLabel->
+  "During evaluation of \
+In[287]:=",ExpressionUUID->"d3f6f2f3-bc7d-2742-88af-b7203d8502d4"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "General", "stop", 
+   "\"Further output of \\!\\(\\*StyleBox[RowBox[{\\\"NIntegrate\\\", \
+\\\"::\\\", \\\"nlim\\\"}], \\\"MessageName\\\"]\\) will be suppressed during \
+this calculation.\"", 2, 288, 96, 26240390096029403466, "Local"},
+  "MessageTemplate"]], "Message", "MSG",
+ CellChangeTimes->{3.9531624814758663`*^9},
+ CellLabel->
+  "During evaluation of \
+In[287]:=",ExpressionUUID->"71985ebe-41a0-ef4e-8402-6e5083c20725"]
+}, Open  ]],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.953162498620348*^9, 
+  3.953162502770033*^9}},ExpressionUUID->"c3d6f5a5-c2d2-7b41-ad12-\
+52e9a4f77735"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(*", 
+   RowBox[{
+   "Inverter", " ", "a", " ", "ordem", " ", "das", " ", "colunas", " ", "da", 
+    " ", "tabela"}], "*)"}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"resultTableSwapped", "=", 
+     RowBox[{"resultTable", "/.", " ", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"x_", ",", "y_"}], "}"}], ":>", 
+       RowBox[{"{", 
+        RowBox[{"y", ",", "x"}], "}"}]}]}]}], ";"}], "\[IndentingNewLine]", 
+   "\[IndentingNewLine]", 
+   RowBox[{"(*", 
+    RowBox[{
+    "Exibir", " ", "a", " ", "tabela", " ", "com", " ", "as", " ", "colunas", 
+     " ", "invertidas"}], "*)"}], "\n", 
+   RowBox[{"Grid", "[", 
+    RowBox[{
+     RowBox[{"Prepend", "[", 
+      RowBox[{"resultTableSwapped", ",", 
+       RowBox[{"{", 
+        RowBox[{
+        "\"\<Solu\[CCedilla]\[ATilde]o de a\>\"", ",", "\"\<Valor\>\""}], 
+        "}"}]}], "]"}], ",", 
+     RowBox[{"Frame", "->", "All"}]}], "]"}], "\n", "\n"}]}]], "Input",
+ CellChangeTimes->{{3.9531621598601227`*^9, 3.9531621649997864`*^9}, {
+  3.9531621964101963`*^9, 3.953162241137825*^9}, {3.953162331333685*^9, 
+  3.9531623362468796`*^9}},
+ CellLabel->
+  "In[290]:=",ExpressionUUID->"665f1918-13d7-3a48-9c8f-d8c92e383e54"],
+
+Cell[BoxData[{
+ RowBox[{
+  TagBox[GridBox[{
+     {"\"\<Solu\[CCedilla]\[ATilde]o de a\>\"", "\"\<Valor\>\""},
+     {"0.06283067342753694`", "0.1`"},
+     {"0.12667355156789975`", "0.2`"},
+     {"0.19266023320378342`", "0.30000000000000004`"},
+     {"0.26220025635402006`", "0.4`"},
+     {"0.3372448750980404`", "0.5`"},
+     {"0.42081061678645637`", "0.6`"},
+     {"0.5182166947468941`", "0.7000000000000001`"},
+     {"0.6407757827722989`", "0.8`"},
+     {"0.8224268134757333`", "0.9`"}
+    },
+    AutoDelete->False,
+    GridBoxFrame->{"Columns" -> {{True}}, "Rows" -> {{True}}},
+    GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+   "Grid"], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"(*", 
+   RowBox[{"C\[CapitalOAcute]DIGO", " ", "CERTO", " ", "AQUI"}], 
+   "*)"}]}]}], "Input",
+ CellChangeTimes->{{3.9531625397870064`*^9, 
+  3.95316255422007*^9}},ExpressionUUID->"59614125-88f5-934c-94e8-\
+00cbac4c9aed"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(*", 
+   RowBox[{
+   "Definir", " ", "a", " ", "fun\[CCedilla]\[ATilde]o", " ", "que", " ", 
+    "encontra", " ", "a", " ", "solu\[CCedilla]\[ATilde]o", " ", "de", " ", 
+    "a"}], "*)"}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"solveA", "[", "value_", "]"}], ":=", 
+    RowBox[{"a", "/.", " ", "\[IndentingNewLine]", 
+     RowBox[{
+      RowBox[{"FindRoot", "[", 
+       RowBox[{
+        RowBox[{"Evaluate", "[", 
+         RowBox[{"NIntegrate", "[", 
+          RowBox[{
+           RowBox[{
+            RowBox[{"Sqrt", "[", 
+             RowBox[{"2", "/", "Pi"}], "]"}], " ", 
+            RowBox[{"Exp", "[", 
+             RowBox[{
+              RowBox[{"-", "2"}], " ", 
+              RowBox[{"u", "^", "2"}]}], "]"}]}], ",", 
+           RowBox[{"{", 
+            RowBox[{"u", ",", 
+             RowBox[{"-", "a"}], ",", "a"}], "}"}]}], "]"}], "]"}], ",", 
+        RowBox[{"{", 
+         RowBox[{"a", ",", "1"}], "}"}], ",", 
+        RowBox[{"Method", "->", "\"\<Brent\>\""}]}], "]"}], "==", 
+      "value"}]}]}], "\n", "\[IndentingNewLine]", 
+   RowBox[{"(*", 
+    RowBox[{"Criar", " ", "a", " ", "tabela", " ", "de", " ", "resultados"}], 
+    "*)"}], 
+   RowBox[{
+    RowBox[{"resultTable", "=", 
+     RowBox[{"Table", "[", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"val", ",", 
+         RowBox[{"solveA", "[", "val", "]"}]}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"val", ",", "0.1", ",", "0.9", ",", "0.1"}], "}"}]}], "]"}]}],
+     ";"}], "\n", "\[IndentingNewLine]", 
+   RowBox[{"(*", 
+    RowBox[{"Exibir", " ", "a", " ", "tabela", " ", "formatada"}], "*)"}], 
+   "\[IndentingNewLine]", 
+   RowBox[{"Grid", "[", 
+    RowBox[{
+     RowBox[{"Prepend", "[", 
+      RowBox[{"resultTable", ",", 
+       RowBox[{"{", 
+        RowBox[{
+        "\"\<Valor\>\"", ",", "\"\<Solu\[CCedilla]\[ATilde]o de a\>\""}], 
+        "}"}]}], "]"}], ",", 
+     RowBox[{"Frame", "->", "All"}]}], "]"}], "\n"}]}]], "Input",
+ CellChangeTimes->{{3.953160522406225*^9, 3.953160531858013*^9}, {
+  3.9531624341424637`*^9, 
+  3.953162454501379*^9}},ExpressionUUID->"aa9679de-4d15-f14b-b525-\
+5888292e8b87"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(*", 
+   RowBox[{
+   "Inverter", " ", "a", " ", "ordem", " ", "das", " ", "colunas", " ", "da", 
+    " ", "tabela"}], "*)"}], "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"resultTableSwapped", "=", 
+     RowBox[{"resultTable", "/.", " ", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"x_", ",", "y_"}], "}"}], ":>", 
+       RowBox[{"{", 
+        RowBox[{"y", ",", "x"}], "}"}]}]}]}], ";"}], "\n", 
+   "\[IndentingNewLine]", 
+   RowBox[{"(*", 
+    RowBox[{
+    "Exibir", " ", "a", " ", "tabela", " ", "com", " ", "as", " ", "colunas", 
+     " ", "invertidas"}], "*)"}], "\[IndentingNewLine]", 
+   RowBox[{"Grid", "[", 
+    RowBox[{
+     RowBox[{"Prepend", "[", 
+      RowBox[{"resultTableSwapped", ",", 
+       RowBox[{"{", 
+        RowBox[{
+        "\"\<Solu\[CCedilla]\[ATilde]o de a\>\"", ",", "\"\<Valor\>\""}], 
+        "}"}]}], "]"}], ",", 
+     RowBox[{"Frame", "->", "All"}]}], "]"}], "\n", "\n"}]}]], "Input",
+ CellChangeTimes->{{3.953160547025812*^9, 3.9531605783737335`*^9}, 
+   3.9531623644822273`*^9, 3.9531624120435257`*^9, 3.953162463921854*^9, {
+   3.9531625184221916`*^9, 3.953162521245983*^9}},
+ CellLabel->
+  "In[292]:=",ExpressionUUID->"8cce9886-1040-9b40-a9de-8dedad2b89ec"],
+
+Cell[BoxData[
+ TagBox[GridBox[{
+    {"\<\"Solu\[CCedilla]\[ATilde]o de a\"\>", "\<\"Valor\"\>"},
+    {"0.06283067342753694`", "0.1`"},
+    {"0.12667355156789975`", "0.2`"},
+    {"0.19266023320378342`", "0.30000000000000004`"},
+    {"0.26220025635402006`", "0.4`"},
+    {"0.3372448750980404`", "0.5`"},
+    {"0.42081061678645637`", "0.6`"},
+    {"0.5182166947468941`", "0.7000000000000001`"},
+    {"0.6407757827722989`", "0.8`"},
+    {"0.8224268134757333`", "0.9`"}
+   },
+   AutoDelete->False,
+   GridBoxFrame->{"Columns" -> {{True}}, "Rows" -> {{True}}},
+   GridBoxItemSize->{"Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}],
+  "Grid"]], "Output",
+ CellChangeTimes->{{3.9531605518447*^9, 3.9531605803258934`*^9}, 
+   3.953162413314436*^9, 3.9531624705757256`*^9, 3.953162533433861*^9},
+ CellLabel->
+  "Out[293]=",ExpressionUUID->"f001e4c8-026c-4845-934d-9cd5ed5daa13"]
+}, Open  ]]
+},
+WindowSize->{1141.2, 573.6},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+Magnification:>0.6 Inherited,
+FrontEndVersion->"14.1 for Microsoft Windows (64-bit) (July 16, 2024)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"e90f7410-7df5-8d48-bb10-aefb0d2494b4"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 2419, 63, 131, "Input",ExpressionUUID->"c5e5aa4f-a6f7-0448-9f57-a388a599f5c2"],
+Cell[2998, 87, 405, 10, 16, "Message",ExpressionUUID->"e392a14b-c84d-9641-acba-2419412b848a"],
+Cell[3406, 99, 407, 10, 16, "Message",ExpressionUUID->"cbe283d1-16a5-f14b-9acd-6ffbab10a2f2"],
+Cell[3816, 111, 405, 10, 16, "Message",ExpressionUUID->"d3f6f2f3-bc7d-2742-88af-b7203d8502d4"],
+Cell[4224, 123, 459, 10, 16, "Message",ExpressionUUID->"71985ebe-41a0-ef4e-8402-6e5083c20725"]
+}, Open  ]],
+Cell[4698, 136, 152, 3, 19, "Input",ExpressionUUID->"c3d6f5a5-c2d2-7b41-ad12-52e9a4f77735"],
+Cell[4853, 141, 1228, 33, 85, "Input",ExpressionUUID->"665f1918-13d7-3a48-9c8f-d8c92e383e54"],
+Cell[6084, 176, 987, 25, 157, "Input",ExpressionUUID->"59614125-88f5-934c-94e8-00cbac4c9aed"],
+Cell[7074, 203, 2160, 59, 108, "Input",ExpressionUUID->"aa9679de-4d15-f14b-b525-5888292e8b87"],
+Cell[CellGroupData[{
+Cell[9259, 266, 1250, 33, 85, "Input",ExpressionUUID->"8cce9886-1040-9b40-a9de-8dedad2b89ec"],
+Cell[10512, 301, 873, 20, 126, "Output",ExpressionUUID->"f001e4c8-026c-4845-934d-9cd5ed5daa13"]
+}, Open  ]]
+}
+]
+*)
+
